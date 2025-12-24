@@ -1,0 +1,570 @@
+--PUT THIS SCRIPT ON SERVERSCRIPT, BACKDOOR, OR ANYTHING THAT IS VISIBLE TO EVERYONE
+--THIS IS PLAIN SCRIPT, NOT MODULESCRIPT THAT USES REQUIRE
+--SOMETIMES IT CAN BE CLIENT OR SERVER OR BACKDOOR [SERVER OR BACKDOOR CAN BE FULL ACCESS TO SERVERSIDE SCRIPTS]
+ 
+--FUNCTION
+local function Startgui(userName)
+    local Name = userName
+    
+    local player = game.Players:FindFirstChild(Name)    
+    local Pic = "rbxthumb://type=AvatarHeadShot&id=82259841519917&w=420&h=420"
+    local chat = game:GetService("Chat")
+    local isOpen = true
+    
+    if not player then return end
+    
+    local Pgui = player.PlayerGui
+    
+    local Main = Instance.new("ScreenGui", Pgui)
+    local Frame = Instance.new("Frame", Main)
+    local Title = Instance.new("TextLabel", Frame)    
+    local toggleBtn = Instance.new("TextButton", Frame)
+    
+    local Scroll = Instance.new("ScrollingFrame", Main)    
+    local UIList = Instance.new("UIListLayout", Scroll)
+    local UIPad = Instance.new("UIPadding", Scroll)
+    
+    local btn = Instance.new("TextButton", Scroll)
+    local btn2 = Instance.new("TextButton", Scroll)
+    local btn3 = Instance.new("TextButton", Scroll)
+    local btn4 = Instance.new("TextButton", Scroll)
+    local btn5 = Instance.new("TextButton", Scroll)
+    local btn6 = Instance.new("TextButton", Scroll)
+    local btn7 = Instance.new("TextButton", Scroll)
+    local btn8 = Instance.new("TextButton", Scroll)
+    local btn9 = Instance.new("TextButton", Scroll)
+    local btn10 = Instance.new("TextButton", Scroll)
+    local btn11 = Instance.new("TextButton", Scroll)
+    local btn12 = Instance.new("TextButton", Scroll)
+    local btn13 = Instance.new("TextButton", Scroll)
+    local btn14 = Instance.new("TextButton", Scroll)
+    local btn15 = Instance.new("TextButton", Scroll)
+    local btn16 = Instance.new("TextButton", Scroll)
+    local btn17 = Instance.new("TextButton", Scroll)
+    local btn18 = Instance.new("TextButton", Scroll)
+    local btn19 = Instance.new("TextButton", Scroll)
+    local btn20 = Instance.new("TextButton", Scroll)
+    
+    Main.Name = "Team_L0OLKIDD0"
+    
+    Frame.Name = "TopBar"
+    Frame.Size = UDim2.new(0, 250, 0, 30)    
+    Frame.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    Frame.BorderColor3 = Color3.new(1, 0, 0)
+    Frame.BorderSizePixel = 2
+    Frame.Position = UDim2.new(0.2, 0, 0, 0)
+    Frame.AnchorPoint = Vector2.new(0.5, 0)
+    
+    toggleBtn.BackgroundColor3 = Color3.new(1, 0, 0)
+    toggleBtn.BorderColor3 = Color3.new(0.5, 0, 0)
+    toggleBtn.BorderSizePixel = 2
+    toggleBtn.Text = "Close"
+    toggleBtn.Size = UDim2.new(0, 30, 0, 30)
+    toggleBtn.TextScaled = true
+    toggleBtn.TextColor3 = Color3.new(1, 1, 1)
+    
+    Title.AnchorPoint = Vector2.new(0.5, 0)
+    Title.Position = UDim2.new(0.5, 0, 0, 0)
+    Title.Size = UDim2.new(0, 100, 0, 30)
+    Title.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    Title.BorderColor3 = Color3.new(1, 0, 0)
+    Title.BorderSizePixel = 2
+    Title.Text = "team_L0OLKIDD0 v1"
+    Title.TextScaled = true
+    Title.TextColor3 = Color3.new(1, 1, 1)
+    
+    Scroll.AnchorPoint = Vector2.new(0, 0.5)
+    Scroll.Position = UDim2.new(0.2, 0, 0.28, 0)
+    Scroll.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    Scroll.BorderColor3 = Color3.new(1, 0, 0)
+    Scroll.BorderSizePixel = 2
+    Scroll.Size = UDim2.new(0, 250, 0, 100)
+    Scroll.Active = true
+    Scroll.AnchorPoint = Vector2.new(0.5, 0.5)
+    
+    UIList.Wraps = true
+    UIList.Padding = UDim.new(0.019, 0)
+    UIList.FillDirection = Enum.FillDirection.Horizontal
+    
+    UIPad.PaddingTop = UDim.new(0.019, 0)
+    UIPad.PaddingLeft = UDim.new(0.079, 0)
+    
+    btn.AnchorPoint = Vector2.new(0.5, 0.5)
+    btn.Size = UDim2.new(0, 45, 0, 45)
+    btn.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn.BorderColor3 = Color3.new(1, 0, 0)
+    btn.BorderSizePixel = 2
+    btn.TextScaled = true
+    btn.TextColor3 = Color3.new(1, 1, 1)
+    btn.Text = "MUSIC"
+    
+    btn2.AnchorPoint = Vector2.new(0.5, 0.5)
+    btn2.Size = UDim2.new(0, 45, 0, 45)
+    btn2.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn2.BorderColor3 = Color3.new(1, 0, 0)
+    btn2.BorderSizePixel = 2
+    btn2.TextScaled = true
+    btn2.TextColor3 = Color3.new(1, 1, 1)
+    btn2.Text = "CHANGE SKYBOX"
+    
+    btn3.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn3.Size = UDim2.new(0, 45, 0, 45)
+    btn3.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn3.BorderColor3 = Color3.new(1, 0, 0)
+    btn3.BorderSizePixel = 2
+    btn3.TextScaled = true
+    btn3.TextColor3 = Color3.new(1, 1, 1)
+    btn3.Text = "HACK CHAT"
+    
+    btn4.AnchorPoint = Vector2.new(0.5, 0.5)
+    btn4.Size = UDim2.new(0, 45, 0, 45)
+    btn4.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn4.BorderColor3 = Color3.new(1, 0, 0)
+    btn4.BorderSizePixel = 2
+    btn4.TextScaled = true
+    btn4.TextColor3 = Color3.new(1, 1, 1)
+    btn4.Text = "HINT"
+    
+    btn5.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn5.Size = UDim2.new(0, 45, 0, 45)
+    btn5.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn5.BorderColor3 = Color3.new(1, 0, 0)
+    btn5.BorderSizePixel = 2
+    btn5.TextScaled = true
+    btn5.TextColor3 = Color3.new(1, 1, 1)
+    btn5.Text = "KILL ALL"
+    
+    btn6.AnchorPoint = Vector2.new(0.5, 0.5)
+    btn6.Size = UDim2.new(0, 45, 0, 45)
+    btn6.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn6.BorderColor3 = Color3.new(1, 0, 0)
+    btn6.BorderSizePixel = 2
+    btn6.TextScaled = true
+    btn6.TextColor3 = Color3.new(1, 1, 1)
+    btn6.Text = "DECAL SPAM"
+    
+    btn7.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn7.Size = UDim2.new(0, 45, 0, 45)
+    btn7.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn7.BorderColor3 = Color3.new(1, 0, 0)
+    btn7.BorderSizePixel = 2
+    btn7.TextScaled = true
+    btn7.TextColor3 = Color3.new(1, 1, 1)
+    btn7.Text = "JUMPSCARE"
+    
+    btn8.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn8.Size = UDim2.new(0, 45, 0, 45)
+    btn8.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn8.BorderColor3 = Color3.new(1, 0, 0)
+    btn8.BorderSizePixel = 2
+    btn8.TextScaled = true
+    btn8.TextColor3 = Color3.new(1, 1, 1)
+    btn8.Text = "BRING EVERYTHING"
+    
+    btn9.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn9.Size = UDim2.new(0, 45, 0, 45)
+    btn9.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn9.BorderColor3 = Color3.new(1, 0, 0)
+    btn9.BorderSizePixel = 2
+    btn9.TextScaled = true
+    btn9.TextColor3 = Color3.new(1, 1, 1)
+    btn9.Text = "BACKDOOR CHECK (FAKE)"
+    
+    btn10.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn10.Size = UDim2.new(0, 45, 0, 45)
+    btn10.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn10.BorderColor3 = Color3.new(1, 0, 0)
+    btn10.BorderSizePixel = 2
+    btn10.TextScaled = true
+    btn10.TextColor3 = Color3.new(1, 1, 1)
+    btn10.Text = "DESTRUCTION"
+    
+    btn11.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn11.Size = UDim2.new(0, 45, 0, 45)
+    btn11.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn11.BorderColor3 = Color3.new(1, 0, 0)
+    btn11.BorderSizePixel = 2
+    btn11.TextScaled = true
+    btn11.TextColor3 = Color3.new(1, 1, 1)
+    btn11.Text = "BOMB"
+    
+    btn12.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn12.Size = UDim2.new(0, 45, 0, 45)
+    btn12.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn12.BorderColor3 = Color3.new(1, 0, 0)
+    btn12.BorderSizePixel = 2
+    btn12.TextScaled = true
+    btn12.TextColor3 = Color3.new(1, 1, 1)
+    btn12.Text = "GET TOOLS"
+    
+    btn13.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn13.Size = UDim2.new(0, 45, 0, 45)
+    btn13.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn13.BorderColor3 = Color3.new(1, 0, 0)
+    btn13.BorderSizePixel = 2
+    btn13.TextScaled = true
+    btn13.TextColor3 = Color3.new(1, 1, 1)
+    btn13.Text = "LIGHTNING PLAYERS"
+    
+    btn14.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn14.Size = UDim2.new(0, 45, 0, 45)
+    btn14.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn14.BorderColor3 = Color3.new(1, 0, 0)
+    btn14.BorderSizePixel = 2
+    btn14.TextScaled = true
+    btn14.TextColor3 = Color3.new(1, 1, 1)
+    btn14.Text = "CAN'T SLEEP"
+    
+    btn15.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn15.Size = UDim2.new(0, 45, 0, 45)
+    btn15.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn15.BorderColor3 = Color3.new(1, 0, 0)
+    btn15.BorderSizePixel = 2
+    btn15.TextScaled = true
+    btn15.TextColor3 = Color3.new(1, 1, 1)
+    btn15.Text = "REMOVE HUMANOID"
+    
+    btn16.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn16.Size = UDim2.new(0, 45, 0, 45)
+    btn16.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn16.BorderColor3 = Color3.new(1, 0, 0)
+    btn16.BorderSizePixel = 2
+    btn16.TextScaled = true
+    btn16.TextColor3 = Color3.new(1, 1, 1)
+    btn16.Text = "WHAT IS GRAVITY?"
+    
+    btn17.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn17.Size = UDim2.new(0, 45, 0, 45)
+    btn17.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn17.BorderColor3 = Color3.new(1, 0, 0)
+    btn17.BorderSizePixel = 2
+    btn17.TextScaled = true
+    btn17.TextColor3 = Color3.new(1, 1, 1)
+    btn17.Text = "REMOVE PLAYERS' ROOT"
+    
+    btn18.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn18.Size = UDim2.new(0, 45, 0, 45)
+    btn18.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn18.BorderColor3 = Color3.new(1, 0, 0)
+    btn18.BorderSizePixel = 2
+    btn18.TextScaled = true
+    btn18.TextColor3 = Color3.new(1, 1, 1)
+    btn18.Text = "HEAL"
+    
+    btn19.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn19.Size = UDim2.new(0, 45, 0, 45)
+    btn19.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn19.BorderColor3 = Color3.new(1, 0, 0)
+    btn19.BorderSizePixel = 2
+    btn19.TextScaled = true
+    btn19.TextColor3 = Color3.new(1, 1, 1)
+    btn19.Text = "TURN PLAYERS WEAK"
+    
+    btn20.AnchorPoint = Vector2.new(0.5, 0.5)    
+    btn20.Size = UDim2.new(0, 45, 0, 45)
+    btn20.BackgroundColor3 = Color3.new(0.5, 0, 0)
+    btn20.BorderColor3 = Color3.new(1, 0, 0)
+    btn20.BorderSizePixel = 2
+    btn20.TextScaled = true
+    btn20.TextColor3 = Color3.new(1, 1, 1)
+    btn20.Text = "KILL THE CLOSEST PLAYER"
+    
+    --CONFIGS--
+    toggleBtn.MouseButton1Click:Connect(function()
+        isOpen = not isOpen
+        
+        if isOpen == false then
+            Scroll.Visible = false
+            toggleBtn.Text = "Open"
+        else
+            Scroll.Visible = true
+            toggleBtn.Text = "Close"
+        end
+        
+    end)
+    
+    --BUTTON FUNCTIONS--
+    btn.MouseButton1Click:Connect(function()
+        local Sound = Instance.new("Sound", workspace)
+        Sound.Volume = 10
+        Sound.SoundId = "rbxassetid://134904159263853"
+        Sound.Looped = true
+        Sound.Pitch = 0.1
+        
+        Sound:Play()
+    end)
+    
+    btn2.MouseButton1Click:Connect(function()
+        for _, obj in pairs(game.Lighting:GetChildren()) do
+            if obj:IsA("Sky") then
+                obj:Destroy()
+            end
+        end
+        
+        local Sky = Instance.new("Sky", game.Lighting)
+        Sky.SkyboxDn = Pic
+        Sky.SkyboxLf = Pic
+        Sky.SkyboxBk = Pic
+        Sky.SkyboxFt = Pic
+        Sky.SkyboxRt = Pic
+        Sky.SkyboxUp = Pic
+    end)
+    
+    btn3.MouseButton1Click:Connect(function()
+        for _, v in pairs(game.Players:GetPlayers()) do
+            while true do
+                task.wait(1)
+                local head = v.Character.Head
+                
+                chat:Chat(head, "L0OLKIDD0 IS HERE!!")
+            end
+        end
+    end)
+    
+    btn4.MouseButton1Click:Connect(function()
+        local Hint = Instance.new("Hint", workspace)
+        Hint.Text = "team L0OLKIDD0 make you better or we hack you!!!"
+    end)
+    
+    btn5.MouseButton1Click:Connect(function()
+        for _, plr in pairs(game.Players:GetPlayers()) do
+            plr.Character.Humanoid.Health = 0
+        end
+    end)
+    
+    btn6.MouseButton1Click:Connect(function()
+        for _, obj in pairs(workspace:GetDescendants()) do
+            if obj:IsA("Part") or obj:IsA("MeshPart") then
+                
+                local decal = Instance.new("Decal", obj)
+                decal.Texture = Pic
+                decal.Face = Enum.NormalId.Top
+                
+                local decal = Instance.new("Decal", obj)
+                decal.Texture = Pic
+                decal.Face = Enum.NormalId.Bottom
+                
+                local decal = Instance.new("Decal", obj)
+                decal.Texture = Pic
+                decal.Face = Enum.NormalId.Left
+                
+                local decal = Instance.new("Decal", obj)
+                decal.Texture = Pic
+                decal.Face = Enum.NormalId.Right
+                
+                local decal = Instance.new("Decal", obj)
+                decal.Texture = Pic
+                decal.Face = Enum.NormalId.Front
+                
+                local decal = Instance.new("Decal", obj)
+                decal.Texture = Pic
+                decal.Face = Enum.NormalId.Back
+                
+            end
+        end
+    end)
+    
+    btn7.MouseButton1Click:Connect(function()    
+        for _, plr in pairs(game.Players:GetPlayers()) do
+            
+            local p = Instance.new("ScreenGui", plr.PlayerGui)
+            
+            local Sound = Instance.new("Sound", workspace)
+            Sound.SoundId = "rbxassetid://134904159263853"
+            Sound.Volume = 10
+            Sound:Play()
+            
+            local ScareImage = Instance.new("ImageLabel", p)
+            ScareImage.Image = Pic
+            ScareImage.AnchorPoint = Vector2.new(0.5, 0.5)
+            ScareImage.Position = UDim2.new(0.5, 0, 0.5, 0)
+            ScareImage.Size = UDim2.new(0, 800, 0, 400)
+            ScareImage.BackgroundColor3 = Color3.new(1, 0, 0)
+            
+            Sound.Ended:Connect(function()
+                p:Destroy()
+                Sound:Destroy()
+            end)
+        end
+    end)
+    
+    btn8.MouseButton1Click:Connect(function()
+        for _, v in pairs(workspace:GetDescendants()) do
+            if v:IsA("Part") then
+                if v.Anchored == false then
+                    v.Position = player.Character.HumanoidRootPart.Position
+                end
+            end
+        end
+    end)
+    
+    btn9.MouseButton1Click:Connect(function()        
+        for _, plr in pairs(game.Players:GetPlayers()) do
+            local Gui = Instance.new("ScreenGui", plr.PlayerGui)
+            
+            local Message = Instance.new("TextLabel", Gui)
+            Message.Text = "SEARCHING BACKDOOR...."
+            Message.Size = UDim2.new(1, 0, 1, 0)
+            Message.BackgroundTransparency = 0.5
+            Message.TextSize = 20
+            
+            task.delay(2, function()
+                local Sound = Instance.new("Sound", workspace)
+                Sound.SoundId = "rbxassetid://134904159263853"
+                Sound.Volume = 10
+                Sound:Play()
+                
+                Message.Text = "âœ…BACKDOOR FOUNDEDâœ…"
+                Sound.Ended:Wait()
+                Gui:Destroy()
+            end)
+        end
+    end)
+    
+    btn10.MouseButton1Click:Connect(function()
+        for _, v in pairs(workspace:GetDescendants()) do
+            if v:IsA("Part") then
+                v.Anchored = false
+            end
+        end
+    end)
+    
+    btn11.MouseButton1Click:Connect(function()
+        local Bomb = Instance.new("Part", workspace)
+        Bomb.Size = Vector3.new(8, 7, 8)
+        Bomb.Color = Color3.fromRGB(255, 0, 0)
+        Bomb.Position = player.Character.HumanoidRootPart.Position + Vector3.new(0, 10, 0)
+        Bomb.Name = "ðŸ’€MEGA NUKEðŸ’€"
+        
+        local Fire = Instance.new("Fire", Bomb)
+        Fire.Size = 30
+        Fire.Heat = 9
+        
+        local SG = Instance.new("SurfaceGui")
+        SG.Parent = Bomb
+        SG.CanvasSize = Vector2.new(800, 600)
+        
+        local CountDownTxt = Instance.new("TextLabel", SG)
+        CountDownTxt.Position = UDim2.new(0.059, 0, 0.1, 0)
+        CountDownTxt.Size = UDim2.new(0, 700, 0, 350)
+        CountDownTxt.BackgroundColor3 = Color3.new(0, 0, 0)
+        CountDownTxt.TextColor3 = Color3.fromRGB(0, 255, 0)
+        CountDownTxt.TextSize = 50
+        CountDownTxt.Name = "FuseCountDown"
+        
+        while true do
+            for i = 10, 0, -1 do
+                local Sound = Instance.new("Sound", game.workspace)
+                Sound.SoundId = "rbxassetid://134904159263853"
+                Sound.Volume = 10
+                Sound.Name = "Tick"
+                Sound:Play()
+                task.wait(1)
+                Sound:Destroy()
+                CountDownTxt.Text = i       
+            end
+            
+            local Explosion = Instance.new("Explosion", Bomb)
+            Explosion.Position = Bomb.Position
+            Explosion.BlastRadius = 9999999999999999999999999999999999999 --Hacker who flew the outside of the MEGA NUKE Max BlastRadiusðŸ’€
+            
+            local Sound = Instance.new("Sound", game.workspace)
+            Sound.SoundId = "rbxassetid://5801257793"
+            Sound.Volume = 10
+            Sound.Name = "Explosion"
+            Sound:Play()
+            wait(2)
+            Sound:Destroy() 
+            Bomb:Destroy()
+            break
+        end
+    end)
+    
+    btn12.MouseButton1Click:Connect(function()
+        for _, obj in pairs(game:GetDescendants()) do
+            if obj:IsA("Tool") then
+                obj.Parent = player.Backpack
+            end
+        end
+    end)
+    btn13.MouseButton1Click:Connect(function()
+        for _, plr in pairs(game.Players:GetPlayers()) do
+            if plr ~= player then
+                local root = plr.Character.HumanoidRootPart
+                local head = plr.Character.Head
+                
+                local Bolt = Instance.new("Part", root)
+                Bolt.Material = Enum.Material.Neon
+                Bolt.Color = Color3.new(1, 1, 0)
+                Bolt.Size = Vector3.new(1, 50, 1)
+                Bolt.Anchored = true
+                Bolt.Position = root.Position + Vector3.new(0, 27, 0)
+                
+                local Explode = Instance.new("Explosion", head)
+                Explode.Position = head.Position
+                
+                local sound = Instance.new("Sound", workspace)
+                sound.SoundId = "rbxassetid://134904159263853"
+                sound.Volume = 1e26
+                sound:Play()
+                
+                sound.Ended:Wait()
+                Bolt:Destroy()
+            end
+        end
+    end)
+    
+    btn14.MouseButton1Click:Connect(function()
+        for _, m in pairs(workspace:GetDescendants()) do
+            if m:IsA("Sound") then
+                m:Destroy()
+            end
+        end
+        
+        for _, e in pairs(game.Lighting:GetDescendants()) do
+            if e:IsA("ColorCorrectionEffect") then
+                e:Destroy()
+            end
+        end
+        
+        local CC = Instance.new("ColorCorrectionEffect", game.Lighting)
+        CC.TintColor = Color3.new(1, 0, 0)
+        CC.Contrast = 10
+        
+        local Creepy = Instance.new("Sound", workspace)
+        Creepy.SoundId = "rbxassetid://117135792761068"
+        Creepy.Volume = 1
+        Creepy.Pitch = 0.08
+        Creepy.Looped = true
+        Creepy:Play()
+        
+        local hint = Instance.new("Hint", workspace)
+        hint.Text = "Ñ‚HÐ·ÑE @Ð³Ðµ Ñˆ@Ñ‚ÑHIÐ¿G Ñ‡Ð¾U"
+    end)
+    
+    btn15.MouseButton1Click:Connect(function()
+        for _, plr in pairs(game.Players:GetPlayers()) do
+            if plr ~= player then
+                plr.Character.Humanoid:Destroy()
+            end
+        end
+    end)
+    
+    btn16.MouseButton1Click:Connect(function()
+        workspace.Gravity = 1
+    end)
+    
+    btn17.MouseButton1Click:Connect(function()
+        for _, plr in pairs(game.Players:GetPlayers()) do
+            if plr ~= player then
+                plr.Character.HumanoidRootPart:Destroy()
+            end
+        end
+    end)
+    
+    btn18.MouseButton1Click:Connect(function()
+        player.Character.Humanoid.Health = 100
+    end)
+    
+    btn19.MouseButton1Click:Connect(function()
+        for _, plr in pairs(game.Players:GetPla

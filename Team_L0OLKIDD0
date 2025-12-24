@@ -69,7 +69,7 @@ local function Startgui(userName)
     Title.BackgroundColor3 = Color3.new(0.5, 0, 0)
     Title.BorderColor3 = Color3.new(1, 0, 0)
     Title.BorderSizePixel = 2
-    Title.Text = "team_L0OLKIDD0 v1"
+    Title.Text = "Team_L0OLKIDD0 v1"
     Title.TextScaled = true
     Title.TextColor3 = Color3.new(1, 1, 1)
     
@@ -289,7 +289,7 @@ local function Startgui(userName)
         Sound.Volume = 10
         Sound.SoundId = "rbxassetid://134904159263853"
         Sound.Looped = true
-        Sound.Pitch = 0.1
+        Sound.Pitch = 0.9
         
         Sound:Play()
     end)
@@ -316,14 +316,14 @@ local function Startgui(userName)
                 task.wait(1)
                 local head = v.Character.Head
                 
-                chat:Chat(head, "L0OLKIDD0 IS HERE!!")
+                chat:Chat(head, "NEVER MESS WITH L0OLKIDD01!!")
             end
         end
     end)
     
     btn4.MouseButton1Click:Connect(function()
         local Hint = Instance.new("Hint", workspace)
-        Hint.Text = "team L0OLKIDD0 make you better or we hack you!!!"
+        Hint.Text = "team L0OLKIDD0 get in will be best!!!"
     end)
     
     btn5.MouseButton1Click:Connect(function()
@@ -410,11 +410,11 @@ local function Startgui(userName)
             
             task.delay(2, function()
                 local Sound = Instance.new("Sound", workspace)
-                Sound.SoundId = "rbxassetid://134904159263853"
+                Sound.SoundId = "rbxassetid://5348162330"
                 Sound.Volume = 10
                 Sound:Play()
                 
-                Message.Text = "âœ…BACKDOOR FOUNDEDâœ…"
+                Message.Text = "✅BACKDOOR FOUNDED✅"
                 Sound.Ended:Wait()
                 Gui:Destroy()
             end)
@@ -434,7 +434,7 @@ local function Startgui(userName)
         Bomb.Size = Vector3.new(8, 7, 8)
         Bomb.Color = Color3.fromRGB(255, 0, 0)
         Bomb.Position = player.Character.HumanoidRootPart.Position + Vector3.new(0, 10, 0)
-        Bomb.Name = "ðŸ’€MEGA NUKEðŸ’€"
+        Bomb.Name = "💀MEGA NUKE💀"
         
         local Fire = Instance.new("Fire", Bomb)
         Fire.Size = 30
@@ -455,7 +455,7 @@ local function Startgui(userName)
         while true do
             for i = 10, 0, -1 do
                 local Sound = Instance.new("Sound", game.workspace)
-                Sound.SoundId = "rbxassetid://134904159263853"
+                Sound.SoundId = "rbxassetid://4940109913"
                 Sound.Volume = 10
                 Sound.Name = "Tick"
                 Sound:Play()
@@ -466,7 +466,7 @@ local function Startgui(userName)
             
             local Explosion = Instance.new("Explosion", Bomb)
             Explosion.Position = Bomb.Position
-            Explosion.BlastRadius = 9999999999999999999999999999999999999 --Hacker who flew the outside of the MEGA NUKE Max BlastRadiusðŸ’€
+            Explosion.BlastRadius = 9999999999999999999999999999999999999 --Hacker who flew the outside of the MEGA NUKE Max BlastRadius💀
             
             local Sound = Instance.new("Sound", game.workspace)
             Sound.SoundId = "rbxassetid://5801257793"
@@ -539,7 +539,7 @@ local function Startgui(userName)
         Creepy:Play()
         
         local hint = Instance.new("Hint", workspace)
-        hint.Text = "Ñ‚HÐ·ÑE @Ð³Ðµ Ñˆ@Ñ‚ÑHIÐ¿G Ñ‡Ð¾U"
+        hint.Text = "тHзяE @ге ш@тсHIпG чоU"
     end)
     
     btn15.MouseButton1Click:Connect(function()
@@ -567,4 +567,48 @@ local function Startgui(userName)
     end)
     
     btn19.MouseButton1Click:Connect(function()
-        for _, plr in pairs(game.Players:GetPla
+        for _, plr in pairs(game.Players:GetPlayers()) do
+            if plr ~= player then
+                plr.Character.Humanoid.Health = 0.01
+                
+                chat:Chat(player.Character.Head, plr.Name.." became WEAK")
+                task.wait(1)
+            end
+        end
+    end)
+    
+    btn20.MouseButton1Click:Connect(function()
+        local Players = game.Players
+        local MAXDIST = 5
+        
+        local ownRoot = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+        if not ownRoot then return end
+        
+        local ClosestPlr = nil
+        local ClosestDist = MAXDIST
+        
+        for _, plr in ipairs(Players:GetPlayers()) do
+            if plr ~= player
+                and plr.Character
+                and plr.Character:FindFirstChild("HumanoidRootPart")
+                and plr.Character:FindFirstChild("Humanoid") then
+                
+                local dist = (plr.Character.HumanoidRootPart.Position - ownRoot.Position).Magnitude
+                
+                if dist <= ClosestDist then
+                    ClosestDist = dist
+                    ClosestPlr = plr
+                end
+            end
+        end
+        
+        -- kill AFTER loop
+        if ClosestPlr then
+            ClosestPlr.Character.Humanoid.Health = 0
+        end
+    end)
+end
+ 
+--TYPE YOUR USERNAME!
+ 
+Startgui("danis_8590")
